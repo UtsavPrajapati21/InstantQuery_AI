@@ -1,0 +1,9 @@
+**/node_modules
+**/.venv
+**/__pycache__
+**/.env
+**/secure_data
+**/data
+**/validation_results
+**/legacy_tests
+**/dist

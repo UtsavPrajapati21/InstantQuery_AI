@@ -1,0 +1,44 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+# Installed dependencies and build outputs
+**/.venv/
+**/venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+# Private runtime state and generated outputs
+backend/secure_data/
+backend/data/
+backend/validation_results/
+deploy/data/
+deploy/production.env
+deploy/identity/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.enc
+*.log
+# Local editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Retain curated historical verification records
+!verification/**/*.log
+!verification/*.log
