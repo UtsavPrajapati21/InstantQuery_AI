@@ -110,7 +110,6 @@ See [local setup](docs/LOCAL_SETUP.md), [P1 controls](docs/P1_CONTROLS.md), [cha
 
 - **Utsav R. Prajapati** - Team lead, backend/database and frontend implementation.
 - **Sameer Sharma** - AI and natural-language processing responsibilities.
-- **Jason DiMarco** - Original frontend assignment.
 
 ## Scope and limitations
 
